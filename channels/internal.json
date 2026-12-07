@@ -1,8 +1,8 @@
 {
-  "versionCode": 391,
-  "versionName": "0.3.91",
-  "apkUrl": "https://github.com/monarchlabsorg/monarch-app-releases/releases/download/v0.3.91/monarch-0.3.91.apk",
-  "sha256": "b7831bd99a234aa084535ca7823b925bca3abe24d15dd6aae715dc3f10f51e81",
+  "versionCode": 392,
+  "versionName": "0.3.92",
+  "apkUrl": "https://github.com/monarchlabsorg/monarch-app-releases/releases/download/v0.3.92/monarch-0.3.92.apk",
+  "sha256": "7053ba77f1cbf6a6f1930484d8a0cc165e62cbf2b0bb94ff432032593a1ed06d",
   "sizeBytes": 13385819,
-  "commit": "e1cd3a533440390fc7fa43ba62f7722af06f6e24"
+  "commit": "feebf912d55e204f3eba415de2448594072fd2c8"
 }
