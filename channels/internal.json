@@ -1,8 +1,8 @@
 {
-  "versionCode": 430,
-  "versionName": "0.4.30",
-  "apkUrl": "https://github.com/monarchlabsorg/monarch-app-releases/releases/download/v0.4.30/monarch-0.4.30.apk",
-  "sha256": "aaf632f24cd1f3eb13f20278c3eb59d2340216797f7f53f5830524c29e22570e",
+  "versionCode": 440,
+  "versionName": "0.4.40",
+  "apkUrl": "https://github.com/monarchlabsorg/monarch-app-releases/releases/download/v0.4.40/monarch-0.4.40.apk",
+  "sha256": "b907c81f1d8c10bd3201445249623bff7f3bc7cd770eae7a5b9edddb920116d1",
   "sizeBytes": 13451355,
-  "commit": "63e6ebf857d37447ce3446c69176f7c70cb422b3"
+  "commit": "30aeabfc7a6820079a82580b0cb3618acdd967d6"
 }
